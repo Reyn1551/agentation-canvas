@@ -1,0 +1,7 @@
+node_modules
+dist
+.agentation-bridge.log
+.env
+.env.*
+.DS_Store
+*.tsbuildinfo
